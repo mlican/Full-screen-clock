@@ -6,9 +6,9 @@
 
 | 架构 | 文件 | 大小 | 适用设备 |
 | --- | --- | --- | --- |
-| arm64-v8a | [app-arm64-v8a-release.apk](./app-arm64-v8a-release.apk) | 20.7 MB | 绝大多数安卓手机 / 平板（**推荐**） |
-| armeabi-v7a | [app-armeabi-v7a-release.apk](./app-armeabi-v7a-release.apk) | 18.4 MB | 2017 年前后的老机型 |
-| x86_64 | [app-x86_64-release.apk](./app-x86_64-release.apk) | 22.1 MB | 安卓模拟器 / x86 设备 |
+| arm64-v8a | [app-arm64-v8a-release.apk](https://github.com/mlican/Full-screen-clock/releases/latest/download/app-arm64-v8a-release.apk) | 20.7 MB | 绝大多数安卓手机 / 平板（**推荐**） |
+| armeabi-v7a | [app-armeabi-v7a-release.apk](https://github.com/mlican/Full-screen-clock/releases/latest/download/app-armeabi-v7a-release.apk) | 18.4 MB | 2017 年前后的老机型 |
+| x86_64 | [app-x86_64-release.apk](https://github.com/mlican/Full-screen-clock/releases/latest/download/app-x86_64-release.apk) | 22.1 MB | 安卓模拟器 / x86 设备 |
 
 - 当前版本：**1.2.7**
 - 系统要求：**Android 7.0（API 24）及以上**
